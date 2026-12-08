@@ -7,4 +7,5 @@
 * Salt
 
 ## Instructions
-Peel & Grind
+
+* Peel & Grind
