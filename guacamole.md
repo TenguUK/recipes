@@ -7,3 +7,4 @@
 * Salt
 
 ## Instructions
+Format drive
